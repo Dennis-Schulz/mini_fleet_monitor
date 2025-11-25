@@ -1,0 +1,71 @@
+.text {
+  margin-top:20px;
+  text-align: center;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.formContainer {
+  padding-top: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  width: 350px;
+  border: 1px solid #dbdbdb;
+  height: 415px;
+}
+
+.inputContainer {
+  margin-top: 37px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.buttonContainer {
+  margin-top: 15px;
+}
+
+.orContainer {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-top: 30px;
+  font-size: 13px;
+}
+
+.line {
+  width: 110px;
+  height: 1px;
+  background-color: #dbdbdb;
+}
+
+.forgotPasswordLink {
+  margin-top: 70px;
+  font-size: 12px;
+  text-decoration: none;
+  color: #00376b;
+}
+
+.signUpContainer {
+  height: 63px;
+  border: 1px solid #dbdbdb;
+  width: 350px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #000000;
+}
+
+.signUpLink {
+  text-decoration: none;
+  color: #0095f6;
+}
+
+.rightContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}

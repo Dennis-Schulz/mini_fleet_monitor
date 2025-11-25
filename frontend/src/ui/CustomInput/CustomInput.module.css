@@ -1,0 +1,59 @@
+.input {
+  width: 270px;
+  height: 32px;
+  background: #fafafa;
+  color: #737373;
+  font-size: 12px;
+  border: none;
+  border: 1px solid #dbdbdb;
+  padding-left: 8px;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  box-sizing: border-box;
+  border: 2px solid #ccc;
+  display: block;
+}
+
+.input:focus {
+  border-color: #4a90e2;
+  outline: none;
+  box-shadow: 0 0 5px rgba(74, 144, 226, 0.5);
+}
+
+@keyframes shake {
+  0% {
+    transform: translateX(0);
+  }
+  25% {
+    transform: translateX(-5px);
+  }
+  50% {
+    transform: translateX(5px);
+  }
+  75% {
+    transform: translateX(-5px);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+
+.small {
+  width: 132px;
+}
+
+.medium {
+  width: 270px;
+}
+
+.large {
+  width: 300px;
+}
+
+.input:user-invalid {
+  border: 2px solid red;
+  animation: shake 0.3s ease;
+}
+
+.input:valid {
+  border: 2px solid green;
+}

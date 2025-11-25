@@ -1,0 +1,26 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  font-size: 14px;
+  color: #737373;
+}
+
+.container {
+  max-width: 100vw;
+  width: 100%;
+}
+
+.authContainer {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  margin-top: 150px;
+  height: 100vh;
+  max-width: 100vw;
+  color: #000000;
+}

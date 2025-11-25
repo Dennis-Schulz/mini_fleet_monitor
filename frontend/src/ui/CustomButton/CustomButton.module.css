@@ -1,0 +1,46 @@
+.button {
+  background-color: #0095f6;
+  color: #ffffff;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  height: 32px;
+}
+
+.button:hover {
+  background-color: #1877f2;
+}
+
+.small {
+  width: 132px;
+}
+
+.medium {
+  width: 270px;
+}
+
+.large {
+  width: 300px;
+}
+
+.messageButton {
+  width: 190px;
+  background-color: #efefef;
+  color: #000000;
+}
+
+.messageButton:hover {
+  background-color: #dbdbdb;
+}
+
+.editButton {
+  width: 170px;
+  background-color: #efefef;
+  color: #000000;
+  font-weight: 600;
+}
+
+.editButton:hover {
+  background-color: #dbdbdb;
+}

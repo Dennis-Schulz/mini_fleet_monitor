@@ -1,0 +1,51 @@
+version: "3.8"
+
+services:
+  db:
+    image: postgres:15
+    container_name: fleet-postgres
+    environment:
+      POSTGRES_USER: pguser
+      POSTGRES_PASSWORD: pgpass
+      POSTGRES_DB: fleetdb
+    ports:
+      - "5432:5432"
+    volumes:
+      - db_data:/var/lib/postgresql/data
+      - ./backend/db-init:/docker-entrypoint-initdb.d  
+
+  redis:
+    image: redis:7
+    container_name: fleet-redis
+    ports:
+      - "6379:6379"
+
+  api:
+    build: ./backend
+    container_name: fleet-api
+    depends_on:
+      - db
+      - redis
+    env_file:
+      - ./backend/.env.docker
+    ports:
+      - "4000:4000"
+    command: ["node", "src/index.js"]
+    volumes:
+      - ./backend:/usr/src/app
+
+  frontend:
+    build: ./frontend
+    container_name: fleet-frontend
+    depends_on:
+      - api
+    environment:
+      VITE_API_URL: http://localhost:4000
+    ports:
+      - "5173:5173"
+    volumes:
+      - ./frontend:/usr/src/app
+      - /usr/src/app/node_modules 
+
+volumes:
+  db_data:
